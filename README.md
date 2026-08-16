@@ -37,7 +37,7 @@ This website is deployed using GitHub Pages.
 
 ## Live Website
 
-Coming soon.
+https://gabe1285.github.io/my-portfolio/
 
 ## Repository
 
